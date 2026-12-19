@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18 03:13:45",
+  "lastUpdated": "2026-12-19 03:07:16",
   "tools": [
     {
       "name": "Gemini",
@@ -345,13 +345,6 @@
       "tag": "paid"
     },
     {
-      "name": "Remove.bg",
-      "cat": "editing",
-      "url": "https://remove.bg",
-      "desc": "一键 AI 抠图去背景，速度快效果好",
-      "tag": "freemium"
-    },
-    {
       "name": "Clipdrop",
       "cat": "editing",
       "url": "https://clipdrop.co",
@@ -419,13 +412,6 @@
       "cat": "free",
       "url": "https://suno.com",
       "desc": "每日免费音乐生成额度，零基础创作歌曲",
-      "tag": "free"
-    },
-    {
-      "name": "Remove.bg Free",
-      "cat": "free",
-      "url": "https://remove.bg",
-      "desc": "免费 AI 背景移除，每月有免费额度",
       "tag": "free"
     },
     {
