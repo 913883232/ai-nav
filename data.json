@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22 04:52:44",
+  "lastUpdated": "2026-12-23 04:01:46",
   "tools": [
     {
       "name": "Gemini",
@@ -363,13 +363,6 @@
       "cat": "editing",
       "url": "https://pixlr.com",
       "desc": "免费在线图片编辑器，AI 增强与一键美化",
-      "tag": "freemium"
-    },
-    {
-      "name": "美图秀秀",
-      "cat": "editing",
-      "url": "https://www.meitu.com",
-      "desc": "国民级修图工具，AI 人像美颜与图片编辑",
       "tag": "freemium"
     },
     {
